@@ -1,0 +1,60 @@
+/* css/response_viewer.tcss */
+
+ResponseViewer {
+    width: 100%;
+    height: 100%;
+    background: $surface;
+    layout: vertical;
+}
+
+/* Fixed-height top bar */
+#top-bar {
+    width: 100%;
+    height: 3;                  /* 3 lines high */
+    background: $surface-darken-1;
+    border-bottom: tall $primary;
+    padding: 0 2;
+    align-horizontal: left;
+    justify-horizontal: space-between;   /* Title left ← → button right */
+    align-vertical: middle;
+}
+
+#viewer-title {
+    color: $primary;
+    text-style: bold;
+}
+
+#close-response-btn {
+    min-width: 14;
+    width: auto;
+}
+
+/* Fixed-height tabs row */
+#response-tabs {
+    width: 100%;
+    height: 3;                  /* Exactly 3 lines - no auto, no dock */
+    background: $surface;
+}
+
+/* Remaining space: scrollable content */
+#response-content {
+    width: 100%;
+    height: 1fr;                /* Takes all remaining height */
+    overflow-y: auto;
+    overflow-x: auto;
+    background: $surface;
+    padding: 1 2;
+}
+
+/* Content panels */
+#content-json,
+#content-raw,
+#content-headers,
+#content-placeholder {
+    width: 100%;
+    height: auto;
+}
+
+#response-content Static {
+    width: 100%;
+}

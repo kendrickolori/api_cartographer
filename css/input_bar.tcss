@@ -1,0 +1,60 @@
+/* input_bar.tcss - Only styles the internal layout and appearance */
+/* No dock, no height, no border — all handled by parent */
+
+InputBar {
+    /* Just ensure children lay out horizontally with proper spacing */
+    layout: horizontal;
+    padding: 0 1;
+    height: 3;                 /* Fixed height for consistency */
+    background: $surface;
+    align: center middle;
+}
+
+InputBar MethodSelect {
+    width: 1fr;
+    min-width: 12;
+    max-width: 20;
+}
+
+InputBar URLInput {
+    width: 4fr;
+    margin: 0 1;
+}
+
+InputBar SendButton {
+    width: 1fr;
+    min-width: 14;
+    max-width: 20;
+}
+
+/* Focus indicator for URL input */
+URLInput:focus {
+    border: tall $accent;
+}
+
+/* Smooth transitions for button changes */
+SendButton {
+    transition: all 300ms ease;
+}
+
+/* Enhance dynamic variant changes */
+SendButton:primary {
+    background: $primary;
+}
+
+SendButton:warning {
+    background: $warning;
+}
+
+SendButton:error {
+    background: $error;
+}
+
+/* Hover and focus effects */
+SendButton:hover {
+    brightness: 1.15;
+}
+
+SendButton:focus {
+    outline: tall $accent;
+}

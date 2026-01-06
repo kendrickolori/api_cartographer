@@ -1,6 +1,5 @@
-def main():
-    print("Hello from api-cartographer!")
-
+from app import APICartographer
 
 if __name__ == "__main__":
-    main()
+    app = APICartographer()
+    app.run()
